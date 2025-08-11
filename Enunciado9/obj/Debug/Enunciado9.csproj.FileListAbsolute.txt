@@ -1,0 +1,10 @@
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\bin\Debug\Enunciado9.exe.config
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\bin\Debug\Enunciado9.exe
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\bin\Debug\Enunciado9.pdb
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.csproj.AssemblyReference.cache
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.frmEnunciado9.resources
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.Properties.Resources.resources
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.csproj.GenerateResource.cache
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.csproj.CoreCompileInputs.cache
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.exe
+C:\Users\63753\Desktop\ejercicio9forms\Enunciado9\obj\Debug\Enunciado9.pdb
